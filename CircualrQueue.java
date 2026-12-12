@@ -104,7 +104,7 @@ public class CircualrQueue {
     {
         if(isEmpty())
         {
-            System.out.println("queue is empty");
+            System.out.println("queue is empty");   
             return;
         }
 
